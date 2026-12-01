@@ -46,12 +46,12 @@ export default function BiometricGate({ onUnlock }: Props) {
       if (!savedCredId) {
         setStatus('Enregistrement de votre empreinte / FaceID...');
         const userId = crypto.getRandomValues(new Uint8Array(16));
-        const credential = await navigator.credentials.create({ publicKey: {
+        const credential = (await navigator.credentials.create({ publicKey: {
           challenge: randomChallenge(), rp: { name: 'LibreFlow PWA', id: window.location.hostname },
           user: { id: userId, name: 'utilisateur@libreflow.app', displayName: 'Utilisateur LibreFlow' },
           pubKeyCredParams: [{ alg: -7, type: 'public-key' }, { alg: -257, type: 'public-key' }],
           authenticatorSelection: { authenticatorAttachment: 'platform', userVerification: 'required' }, timeout: 60000,
-        }});
+        }})) as PublicKeyCredential | null;
         if (credential) {
           localStorage.setItem('libreflow_passkey_id', bufferToBase64(credential.rawId));
           setHasRegisteredKey(true); onUnlock();
