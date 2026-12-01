@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: "FREEK — Vidéos Libres & Dons Directs",
   description: "FREEK, plateforme vidéo PWA protégée par empreinte digitale.",
   manifest: "/manifest.json",
+  icons: {
+    icon: "/freek-icon.svg",
+    apple: "/freek-icon.svg",
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
@@ -20,7 +24,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   userScalable: false,
-  themeColor: "#000000",
+  themeColor: "#17142F",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

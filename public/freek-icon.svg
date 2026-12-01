@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="40" x2="460" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17142F"/>
+      <stop offset="1" stop-color="#080B13"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="137" y1="124" x2="382" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4FA3"/>
+      <stop offset=".52" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#38D9FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 300 -300 0 256 90)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="94" y="91" width="324" height="330" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
+  <path d="M172 354V174c0-16 13-29 29-29h117" stroke="#A855F7" stroke-linecap="round" stroke-width="61" opacity=".55" filter="url(#shadow)"/>
+  <path d="M172 354V174c0-16 13-29 29-29h117M179 251h106" stroke="url(#mark)" stroke-linecap="round" stroke-linejoin="round" stroke-width="48"/>
+  <path d="m300 284 72 42-72 42v-84Z" fill="#F7F5FF"/>
+  <circle cx="372" cy="149" r="12" fill="#62E8FF"/>
+</svg>
