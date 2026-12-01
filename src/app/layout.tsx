@@ -5,13 +5,13 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "LibreFlow — Vidéos Libres & Dons Directs",
-  description: "Plateforme vidéo PWA protégée par empreinte digitale.",
+  title: "FREEK — Vidéos Libres & Dons Directs",
+  description: "FREEK, plateforme vidéo PWA protégée par empreinte digitale.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "LibreFlow",
+    title: "FREEK",
   },
 };
 
