@@ -52,7 +52,7 @@ export default function BiometricGate({ onUnlock }: Props) {
           pubKeyCredParams: [{ alg: -7, type: 'public-key' }, { alg: -257, type: 'public-key' }],
           authenticatorSelection: { authenticatorAttachment: 'platform', userVerification: 'required' }, timeout: 60000,
         }});
-        if (credential) {
+        if (credential instanceof PublicKeyCredential) {
           localStorage.setItem('libreflow_passkey_id', bufferToBase64(credential.rawId));
           setHasRegisteredKey(true); onUnlock();
         }
